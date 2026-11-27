@@ -70,6 +70,9 @@ ITCC, Universität zu Köln
 **Tom Nico Stamos**  
 ITCC, Universität zu Köln
 
+**René Trost**  
+ITCC, Universität zu Köln
+
 
 ----
 
